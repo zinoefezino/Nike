@@ -1,35 +1,27 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import Hero from "./assets/sections/Hero.jsx";
+import PopularProducts from "./assets/sections/PopularProducts.jsx";
+import SuperQuality from "./assets/sections/SuperQuality.jsx";
+import Services from "./assets/sections/Services.jsx";
+import SpecialOffer from "./assets/sections/SpecialOffer.jsx";
+import CustomerReviews from "./assets/sections/CustomerReview.jsx";
+import Subscribe from "./assets/sections/Subscribe.jsx";
+import Footer from "./assets/sections/Footer.jsx";
+import Nav from "./components/Nav.jsx";
 
-function App() {
-  const [count, setCount] = useState(0)
-
+const App = () => {
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
+      <Nav />
+      <Hero />
+      <PopularProducts />
+      <SuperQuality />
+      <Services />
+      <SpecialOffer />
+      <CustomerReviews />
+      <Subscribe />
+      <Footer />
     </>
-  )
-}
+  );
+};
 
-export default App
+export default App;
