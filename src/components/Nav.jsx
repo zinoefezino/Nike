@@ -42,7 +42,6 @@ const Nav = () => {
         <button
           className="hidden max-lg:block cursor-pointer bg-transparent border-none p-0"
           onClick={() => {
-            console.log("Hamburger clicked");
             setIsMenuOpen(!isMenuOpen);
           }}
         >
@@ -52,7 +51,6 @@ const Nav = () => {
             width={24}
             height={18}
             onClick={() => {
-              console.log("Image clicked");
               setIsMenuOpen(!isMenuOpen);
             }}
           />
