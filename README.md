@@ -1,16 +1,43 @@
-# React + Vite
+# Nike Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+This project is a responsive Nike landing page built using React and Tailwind CSS.  
+I built this project to strengthen my frontend development skills, with a strong focus on component based architecture in React and modern styling using Tailwind.
 
-Currently, two official plugins are available:
+The design and project inspiration came from a JavaScript Mastery tutorial. I followed the tutorial as a learning guide and used it to deepen my understanding of real world frontend workflows.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Purpose
+The main goals of this project were
 
-## React Compiler
+1. Improve my Tailwind CSS skills
+2. Practice building responsive layouts
+3. Improve React component structure
+4. Learn how modern landing pages are structured
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
+1. React
+2. Tailwind CSS
+3. JavaScript
+4. Vite or Create React App depending on setup
 
-## Expanding the ESLint configuration
+## Features
+1. Fully responsive layout for mobile tablet and desktop
+2. Reusable React components
+3. Clean modern user interface
+4. Utility based styling with Tailwind CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## What I Learned
+1. How to structure a React project properly
+2. How to build reusable UI components
+3. How to style layouts efficiently using Tailwind
+4. How to translate a design into a working interface
+
+## Credits
+UI and project inspiration by JavaScript Mastery  
+This project was built strictly for learning and skill development purposes.
+
+## Live Demo
+https://nike-project-livid.vercel.app/
+
+## Getting Started
+
